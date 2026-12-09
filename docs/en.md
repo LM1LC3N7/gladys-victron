@@ -5,7 +5,7 @@ through its **GX device** (Cerbo GX, Ekrano GX, Venus GX, or Venus OS
 on a Raspberry Pi): batteries, solar chargers, inverter/charger, meters and EV
 charging station, read live on your local network. It talks to the MQTT broker
 built into the GX device: nothing goes through the Internet or VRM.
-Unofficial, not affiliated with Victron Energy.
+Unofficial integration.
 
 > **Development version (0.1).** Developed against the official MQTT
 > documentation of Victron and simulated installations, not yet tested on
@@ -102,7 +102,6 @@ logs.
 
 ## Disclaimer
 
-Unofficial integration, not affiliated with Victron Energy. Victron Energy,
-Cerbo GX, Venus OS and VRM are trademarks of Victron Energy B.V. Changing the
+Victron Energy and its logo, as well as Cerbo GX, Venus OS and VRM, are trademarks of Victron Energy B.V. This integration is unofficial and is not affiliated with Victron Energy B.V., nor endorsed or sponsored by it. Changing the
 mode of an inverter/charger or the ESS reserve acts on a real power
 installation: use it knowingly.

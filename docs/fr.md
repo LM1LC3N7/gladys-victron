@@ -5,7 +5,7 @@ son **GX** (Cerbo GX, Ekrano GX, Venus GX, ou Venus OS sur un
 Raspberry Pi) : batteries, chargeurs solaires, onduleur/chargeur, compteurs et
 borne de recharge, lus en direct sur votre réseau local. Elle dialogue avec le
 broker MQTT intégré au GX : rien ne passe par Internet ni par VRM. Non
-officielle, sans lien avec Victron Energy.
+officielle.
 
 > **Version de développement (0.1).** Développée à partir de la documentation
 > MQTT officielle de Victron et d'installations simulées, pas encore testée sur
@@ -104,7 +104,6 @@ est stocké comme secret par Gladys et n'apparaît jamais dans les logs.
 
 ## Avertissement
 
-Intégration non officielle, sans lien avec Victron Energy. Victron Energy,
-Cerbo GX, Venus OS et VRM sont des marques de Victron Energy B.V. Changer le
+Victron Energy et son logo, ainsi que Cerbo GX, Venus OS et VRM, sont des marques de Victron Energy B.V. Cette intégration est non officielle, sans lien avec Victron Energy B.V. ni approuvée par Victron Energy B.V. Changer le
 mode d'un onduleur/chargeur ou la réserve de l'ESS agit sur une vraie
 installation électrique : faites-le en connaissance de cause.

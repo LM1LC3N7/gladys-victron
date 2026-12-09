@@ -81,3 +81,4 @@ No dedicated topic for this integration. Once the 10 integrations claimed on
   absent from our own echoed full publish (missed while disconnected).
 - **TLS certificate verification off by default**: the GX serves its own
   certificate.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = "logo kleur.svg" of the press kit linked from https://www.victronenergy.com/press (https://www.victronenergy.com/upload/logoVictronEnergy.zip), unmodified, on a white card as its "Use of Victron Energy logo" PDF asks (original colours, white background, white space). Owner read: Victron Energy B.V. (https://www.victronenergy.com/p/legal-notice). The module has no THIRD_PARTY_NOTICES.md; the notice is in README and docs.

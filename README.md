@@ -5,7 +5,7 @@
 a Raspberry Pi): battery monitors, solar chargers, PV inverters,
 inverter/chargers, grid and AC load meters, EV charging stations, read and
 controlled through the **local MQTT broker of the GX device**. No cloud, no
-VRM. Unofficial, not affiliated with Victron Energy.
+VRM. Unofficial integration.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
@@ -76,5 +76,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Victron Energy, Cerbo GX, Venus OS and VRM are trademarks of
-Victron Energy B.V.; this project is not affiliated with Victron Energy.
+Apache-2.0. Victron Energy and its logo, as well as Cerbo GX, Venus OS and VRM, are trademarks of Victron Energy B.V. This integration is unofficial and is not affiliated with Victron Energy B.V., nor endorsed or sponsored by it.
